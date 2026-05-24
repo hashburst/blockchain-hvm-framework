@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+*.DS_Store
+__MACOSX/
+._*
+
+# Go binaries
+blockchain-core/hashburst-core
+hvm-framework/hashburst-hvm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+backend/venv/
+*.egg-info/
+.env
+
+# Node.js
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+
+# Logs
+*.log
+*.log.*
+
+# Supervisor
+/var/log/supervisor/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Test artifacts
+.pytest_cache/
