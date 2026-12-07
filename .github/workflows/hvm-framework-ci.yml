@@ -1,0 +1,30 @@
+name: HVM Framework CI
+on:
+  push:
+    branches:
+      - main
+      - "release/**"
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  go:
+    name: Go build and test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: hvm-framework
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: hvm-framework/go.mod
+          cache: false
+      - name: Format check
+        run: test -z "$(gofmt -l .)"
+      - name: Test
+        run: go test ./...
+      - name: Build
+        run: go build -o /tmp/hashburst-hvm .
