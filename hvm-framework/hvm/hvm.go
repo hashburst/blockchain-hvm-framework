@@ -13,10 +13,13 @@ import (
 	"sync"
 )
 
+// Version is the canonical release version of the standalone HVM Framework runtime.
+const Version = "2.0.0"
+
 // Contract represents a deployed smart contract.
 type Contract struct {
 	Address string                 `json:"address"`
-	Type    string                 `json:"type"`  // "HBT-20" | "HBT-721"
+	Type    string                 `json:"type"` // "HBT-20" | "HBT-721"
 	Owner   string                 `json:"owner"`
 	Name    string                 `json:"name"`
 	Symbol  string                 `json:"symbol"`
@@ -60,7 +63,7 @@ func (h *HVM) handleHealth(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(map[string]interface{}{
 		"status":    "ok",
 		"contracts": count,
-		"version":   "1.0.0",
+		"version":   Version,
 	})
 }
 
