@@ -154,7 +154,7 @@ See [USAGE_GUIDE.md](USAGE_GUIDE.md) for API reference and examples.
 | Repository | Description |
 |-----------|-------------|
 | [hashburst/blockchain](https://github.com/hashburst/blockchain) | Production blockchain node (mainnet) |
-| [hashburst/node-installer](https://github.com/hashburst/node-installer) | One-command node installer |
+| [Node Installer v2.2.2](https://github.com/hashburst/node-installer/releases/tag/v2.2.2) | Signed private bootstrap for isolated Linux field tests |
 | [hashburst/HashBurst-Blockchain-WebApp-Core](https://github.com/hashburst/HashBurst-Blockchain-WebApp-Core) | Web application |
 
 ## License
